@@ -3,7 +3,7 @@
 
 # Web Framework
 Flask==3.1.2
-Werkzeug==3.1.4
+Werkzeug==3.1.5
 
 # Kubernetes Client
 kubernetes==34.1.0
