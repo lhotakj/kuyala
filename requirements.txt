@@ -13,4 +13,4 @@ gunicorn==23.0.0
 gevent==25.9.1
 
 # Optional but recommended
-python-dotenv==1.2.1
+python-dotenv==1.2.2
